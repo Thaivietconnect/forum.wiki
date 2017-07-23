@@ -1,0 +1,1 @@
+![](https://i0.wp.com/thaivietconnect.files.wordpress.com/2017/07/tvc-mail-footer.png?ssl=1&w=450)
